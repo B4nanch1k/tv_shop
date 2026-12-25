@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТВ-Подбор — Каталог</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo-link" href="index.html">
+        <img src="assets/logo.svg" alt="ТВ-Подбор — логотип магазина телевизоров">
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a class="active" href="catalog.html">Каталог</a>
+        <a href="product.html">Товар</a>
+        <a href="cart.html">Корзина</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <h1>Каталог телевизоров</h1>
+      <p class="meta">Данные загружаются из data/tvs.json. Фильтры и сортировка работают сразу.</p>
+
+      <form class="filters-box" action="#" method="get" aria-label="Фильтры каталога">
+        <div class="field">
+          <label for="diagonal-filter">Диагональ</label>
+          <select id="diagonal-filter" name="diagonal">
+            <option value="">Все диагонали</option>
+            <option value="32">32"</option>
+            <option value="43">43"</option>
+            <option value="50">50"</option>
+            <option value="55">55"</option>
+            <option value="65">65"</option>
+            <option value="75">75"</option>
+            <option value="85">85"</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="room-filter">Площадь комнаты (м²)</label>
+          <select id="room-filter" name="room">
+            <option value="">Любая площадь</option>
+            <option value="small">До 14 м²</option>
+            <option value="medium">15–24 м²</option>
+            <option value="large">От 25 м²</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="sort-select">Сортировка</label>
+          <select id="sort-select" name="sort">
+            <option value="default">По умолчанию</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+          </select>
+        </div>
+        <div class="field">
+          <button class="btn" type="button" id="reset-filters">Сбросить</button>
+        </div>
+      </form>
+
+      <p class="meta" id="cart-toast" aria-live="polite"></p>
+
+      <section class="cards-grid" id="catalog-grid" aria-label="Список телевизоров">
+        <p class="meta">Загрузка каталога...</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>ТВ-Подбор · Вариант 4 (ПР 2)</span>
+      <span>12 моделей в каталоге</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

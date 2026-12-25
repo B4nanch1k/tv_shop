@@ -1,0 +1,13 @@
+services:
+  tvshop:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - tvshop_data:/app/instance
+    restart: unless-stopped
+
+volumes:
+  tvshop_data:

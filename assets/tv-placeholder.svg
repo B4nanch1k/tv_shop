@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240" role="img" aria-label="Изображение телевизора">
+  <rect width="400" height="240" fill="#e2e8f0" />
+  <rect x="45" y="24" width="310" height="172" rx="8" fill="#0f172a" />
+  <rect x="57" y="36" width="286" height="148" rx="4" fill="#334155" />
+  <circle cx="150" cy="110" r="28" fill="#60a5fa" opacity="0.7" />
+  <polygon points="195,148 255,82 315,148" fill="#93c5fd" opacity="0.8" />
+  <rect x="170" y="196" width="60" height="10" fill="#475569" />
+  <rect x="135" y="206" width="130" height="8" rx="3" fill="#1e293b" />
+</svg>
